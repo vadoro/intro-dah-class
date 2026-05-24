@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>디지털인문예술입문 | 한림대학교 디지털인문예술전공</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="한림대학교 디지털인문예술전공 '디지털인문예술입문(김용수 교수)' 수업 소개 웹사이트. 생성형 AI 리터러시, 웹/앱 개발 및 배포, 프로젝트 기반 학습(e+PBL) 등 최첨단 디지털 역량을 함양하는 융합 교육과정을 소개합니다.">
+  <meta name="keywords" content="디지털인문예술, 한림대학교, AI리터러시, 프로젝트기반학습, 노코드개발, Claude, Gemini, Antigravity, 웹개발, 앱개발">
+  <meta name="author" content="한림대학교 디지털인문예술전공">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="디지털인문예술입문 | 한림대학교">
+  <meta property="og:description" content="인문학적 통찰과 디지털 기술의 경계를 허무는 e+PBL 프로젝트 기반 혁신 수업.">
+  <meta property="og:type" content="website">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Aurora Animation Background -->
+  <div class="aurora-container">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+    <div class="aurora-orb orb-4"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Header & Navigation -->
+  <header id="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo" id="nav-logo">
+        <div class="logo-icon">
+          <i data-lucide="sparkles" style="width: 1.2rem; height: 1.2rem; color: #fff;"></i>
+        </div>
+        <span>디인예 입문</span>
+      </a>
+      
+      <nav aria-label="메인 내비게이션">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#overview" class="nav-link" id="link-overview">수업 정보</a></li>
+          <li><a href="#grading" class="nav-link" id="link-grading">평가 & 계산기</a></li>
+          <li><a href="#syllabus" class="nav-link" id="link-syllabus">강의 로드맵</a></li>
+          <li><a href="#toolkit" class="nav-link" id="link-toolkit">디지털 툴킷</a></li>
+          <li><a href="#projects" class="nav-link" id="link-projects">팀 프로젝트</a></li>
+        </ul>
+      </nav>
+      
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="메뉴 열기/닫기" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-wrapper">
+        <div class="hero-content reveal">
+          <div class="badge badge-cyan">
+            <i data-lucide="award" style="width: 0.9rem; height: 0.9rem;"></i> 2026학년도 1학기 전공 필수
+          </div>
+          <h1>
+            인문학적 통찰과<br>
+            <span class="gradient-text">디지털 기술의 융합</span>
+          </h1>
+          <p class="hero-desc">
+            한림대학교 디지털인문예술전공의 핵심 기초 과목. 코딩 초보자도 생성형 AI(Gemini, Claude, Antigravity)를 정복하고 웹사이트 배포부터 앱 출시까지 완성하는 **e+PBL(프로젝트 기반 학습)** 혁신 수업입니다.
+          </p>
+          <div class="hero-buttons">
+            <a href="#syllabus" class="btn btn-primary" id="btn-hero-syllabus">
+              강의 로드맵 보기 <i data-lucide="arrow-right" style="width: 1.1rem; height: 1.1rem;"></i>
+            </a>
+            <a href="#grading" class="btn btn-secondary" id="btn-hero-calc">
+              학점 시뮬레이터 <i data-lucide="calculator" style="width: 1.1rem; height: 1.1rem;"></i>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-val">e+PBL</span>
+              <span class="meta-lbl">수업 방식</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-val">1,000점</span>
+              <span class="meta-lbl">평가 만점 (절대평가)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-val">시험 없음</span>
+              <span class="meta-lbl">모둠 발표 & 실무 중심</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Hero Interactive Visual Cards -->
+        <div class="hero-visual reveal">
+          <div class="visual-canvas-container">
+            <!-- Glass Floating Card 1 -->
+            <div class="floating-card fc-1">
+              <div class="floating-card-header">
+                <div class="fc-icon" style="background: rgba(var(--cyan), 0.1); color: var(--neon-cyan);">
+                  <i data-lucide="cpu" style="width: 1.2rem; height: 1.2rem;"></i>
+                </div>
+                <h4>AI 리터러시 함양</h4>
+              </div>
+              <p>Gemini 3.5, Claude 3.5를 활용해 나만의 프롬프트 기술과 시각화 웹앱을 설계합니다.</p>
+            </div>
+            <!-- Glass Floating Card 2 -->
+            <div class="floating-card fc-2">
+              <div class="floating-card-header">
+                <div class="fc-icon" style="background: rgba(var(--purple), 0.1); color: var(--neon-purple);">
+                  <i data-lucide="users" style="width: 1.2rem; height: 1.2rem;"></i>
+                </div>
+                <h4>공유와 협업의 문화</h4>
+              </div>
+              <p>"언제나 나보다 뛰어난 사람들 속으로 들어가라." 디인예가 지향하는 최고의 성장 마인드셋.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Class Overview Section -->
+    <section class="section-padding" id="overview">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge badge-purple">Class Overview</div>
+          <h2>인간과 테크놀로지의 연결고리</h2>
+          <p>교수진과 서포터즈, 최고의 인프라(디자인 스튜디오 및 맥 실습실)가 결합하여 여러분의 잠재력을 극대화합니다.</p>
+        </div>
+        
+        <div class="overview-grid">
+          <!-- Card 1: Instructor Info -->
+          <div class="glass-panel overview-card glow-cyan reveal" id="card-instructor">
+            <div class="card-icon" style="background: rgba(var(--cyan), 0.1); color: var(--neon-cyan);">
+              <i data-lucide="user"></i>
+            </div>
+            <h3>김용수 교수</h3>
+            <p>디지털인문예술전공의 중심에서 학생들의 성장을 이끌며 테크와 인문의 융합을 지도합니다.</p>
+            <ul class="info-list">
+              <li class="info-item"><i data-lucide="map-pin" style="width: 1rem; color: var(--neon-cyan);"></i><strong>연구실</strong> <span>본관 6층 2613호</span></li>
+              <li class="info-item"><i data-lucide="mail" style="width: 1rem; color: var(--neon-cyan);"></i><strong>이메일</strong> <span>vadoropupille@gmail.com</span></li>
+              <li class="info-item"><i data-lucide="phone" style="width: 1rem; color: var(--neon-cyan);"></i><strong>전화</strong> <span>033-248-1538</span></li>
+            </ul>
+          </div>
+          
+          <!-- Card 2: Space & Time -->
+          <div class="glass-panel overview-card glow-purple reveal" id="card-classroom">
+            <div class="card-icon" style="background: rgba(var(--purple), 0.1); color: var(--neon-purple);">
+              <i data-lucide="calendar"></i>
+            </div>
+            <h3>강의 시간 & 공간</h3>
+            <p>창의성을 자극하는 실습형 디자인 스튜디오 및 첨단 개인 장비를 대여하여 학습합니다.</p>
+            <ul class="info-list">
+              <li class="info-item"><i data-lucide="clock" style="width: 1rem; color: var(--neon-purple);"></i><strong>시간</strong> <span>월요일 7,8교시 / 수요일 7교시</span></li>
+              <li class="info-item"><i data-lucide="home" style="width: 1rem; color: var(--neon-purple);"></i><strong>강의실</strong> <span>디자인 스튜디오 (7105호)</span></li>
+              <li class="info-item"><i data-lucide="laptop" style="width: 1rem; color: var(--neon-purple);"></i><strong>맥실습실</strong> <span>본관 6층 2617호</span></li>
+            </ul>
+          </div>
+          
+          <!-- Card 3: Support Team -->
+          <div class="glass-panel overview-card glow-blue reveal" id="card-mentors">
+            <div class="card-icon" style="background: rgba(var(--blue), 0.1); color: var(--neon-blue);">
+              <i data-lucide="shield-alert"></i>
+            </div>
+            <h3>멘토 & 기술 지원</h3>
+            <p>코딩이나 디지털 도구가 어렵게 느껴질 때, 언제든 도움을 줄 수 있는 든든한 기술 리더들입니다.</p>
+            <ul class="info-list">
+              <li class="info-item"><i data-lucide="terminal" style="width: 1rem; color: var(--neon-blue);"></i><strong>Tech Guy</strong> <span>이수민 리더</span></li>
+              <li class="info-item"><i data-lucide="users-round" style="width: 1rem; color: var(--neon-blue);"></i><strong>선배 멘토</strong> <span>주현호, 홍지윤, 박근영</span></li>
+              <li class="info-item"><i data-lucide="message-square" style="width: 1rem; color: var(--neon-blue);"></i><strong>커뮤니티</strong> <span>재적생 카카오 단톡방 (비번: welcome)</span></li>
+            </ul>
+          </div>
+
+          <!-- Alert Card: Online Etiquette -->
+          <div class="glass-panel warning-card reveal" id="card-warning">
+            <div class="warning-icon">
+              <i data-lucide="video-off"></i>
+            </div>
+            <div class="warning-content">
+              <h4>온라인 화상 수업 주의사항</h4>
+              <ul>
+                <li><strong>화면 노출 의무</strong> 카메라를 켜고 얼굴 80% 이상 보여야 출석 인정 (비노출 시 감점)</li>
+                <li><strong>이동 수강 절대 금지</strong> 대중교통 등 이동 중에 Meet 수강 시 결석 처리</li>
+                <li><strong>저작권법 준수</strong> 수업 자료 캡처, 녹화, 외부 배포 시 엄격한 민형사상 법적 책임</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grading & Calculator Section -->
+    <section class="section-padding" id="grading" style="position: relative;">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge badge-pink">Grading & Sim</div>
+          <h2>평가 기준 & 학점 계산기</h2>
+          <p>모둠 프로젝트와 실습 활동 위주로 이루어져 있으며, 절대평가로 본인의 노력만큼 공정하게 학점을 받아갑니다.</p>
+        </div>
+        
+        <div class="grading-wrapper">
+          <!-- Left Column: Metrics & AI Ethics -->
+          <div class="grading-info reveal">
+            <h3>평가 배점 시각화 (총 1,000점)</h3>
+            
+            <div class="grading-metrics-grid">
+              <!-- Metric: Attendance -->
+              <div class="glass-panel metric-box glow-cyan">
+                <div class="metric-header">
+                  <span class="metric-title">출석 (Attendance)</span>
+                  <i data-lucide="check-square" style="width: 1.1rem; color: var(--neon-cyan);"></i>
+                </div>
+                <span class="metric-score">100점</span>
+                <div class="metric-bar-container">
+                  <div class="metric-bar" style="width: 10%; background: var(--neon-cyan);"></div>
+                </div>
+              </div>
+              
+              <!-- Metric: Activity -->
+              <div class="glass-panel metric-box glow-purple">
+                <div class="metric-header">
+                  <span class="metric-title">수업 중 활동 (Activity)</span>
+                  <i data-lucide="messages-square" style="width: 1.1rem; color: var(--neon-purple);"></i>
+                </div>
+                <span class="metric-score">300점</span>
+                <div class="metric-bar-container">
+                  <div class="metric-bar" style="width: 30%; background: var(--neon-purple);"></div>
+                </div>
+              </div>
+              
+              <!-- Metric: Assignments -->
+              <div class="glass-panel metric-box glow-pink">
+                <div class="metric-header">
+                  <span class="metric-title">실습 과제 (Homework)</span>
+                  <i data-lucide="book-open" style="width: 1.1rem; color: var(--neon-pink);"></i>
+                </div>
+                <span class="metric-score">300점</span>
+                <div class="metric-bar-container">
+                  <div class="metric-bar" style="width: 30%; background: var(--neon-pink);"></div>
+                </div>
+              </div>
+              
+              <!-- Metric: Project -->
+              <div class="glass-panel metric-box glow-blue">
+                <div class="metric-header">
+                  <span class="metric-title">모둠 프로젝트 (Project)</span>
+                  <i data-lucide="folder-git" style="width: 1.1rem; color: var(--neon-blue);"></i>
+                </div>
+                <span class="metric-score">300점</span>
+                <div class="metric-bar-container">
+                  <div class="metric-bar" style="width: 30%; background: var(--neon-blue);"></div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- AI Ethics Card -->
+            <div class="glass-panel ai-ethics-card">
+              <div class="ai-ethics-title">
+                <i data-lucide="shield-check" style="width: 1.25rem; height: 1.25rem;"></i>
+                <span>생성형 AI 도구 활용 원칙</span>
+              </div>
+              <p>
+                수업 내 과제와 프로젝트 수행 시 AI를 적극 장려합니다. 단, **사용 과정의 전 단계(프롬프트 및 중간 결과물)를 성실히 기록하고 최종 결과물과 함께 제출**해야 합니다. 아울러 AI 활용 결과물에 대한 공적인 책임과 윤리적 태도를 엄수해야 합니다.
+              </p>
+            </div>
+          </div>
+          
+          <!-- Right Column: Interactive Simulator Widget -->
+          <div class="glass-panel calculator-card glow-purple reveal" id="widget-calc">
+            <h3>나의 예상 학점 계산기</h3>
+            <p>각 영역별 성적 지표를 조절하여 최종 성적 등급(A+~F)을 시뮬레이션해 보세요.</p>
+            
+            <form id="calc-form" onsubmit="return false;">
+              <!-- Attendance Input -->
+              <div class="calc-group">
+                <div class="calc-label">
+                  <span>출석 점수 (최대 100점)</span>
+                  <span class="calc-val-bubble" id="attendance-bubble">100점</span>
+                </div>
+                <input type="range" class="calc-slider" id="input-attendance" min="0" max="100" value="100">
+              </div>
+              
+              <!-- Assignments Input -->
+              <div class="calc-group">
+                <div class="calc-label">
+                  <span>과제 점수 (최대 300점)</span>
+                  <span class="calc-val-bubble" id="homework-bubble">270점</span>
+                </div>
+                <input type="range" class="calc-slider" id="input-homework" min="0" max="300" value="270">
+              </div>
+              
+              <!-- Project Input -->
+              <div class="calc-group">
+                <div class="calc-label">
+                  <span>프로젝트 점수 (최대 300점)</span>
+                  <span class="calc-val-bubble" id="project-bubble">280점</span>
+                </div>
+                <input type="range" class="calc-slider" id="input-project" min="0" max="300" value="280">
+              </div>
+              
+              <!-- Activities (Checkboxes for extra points) -->
+              <div class="calc-group">
+                <label class="calc-label"><span>수업 중 활동 및 추가 가점 항목</span></label>
+                <div class="calc-checkboxes">
+                  <label class="calc-check-label" id="lbl-check-q">
+                    <input type="checkbox" id="check-questions" checked>
+                    <div class="check-desc">
+                      <span>꾸준한 수업 중 질문 & 토론 참여 (최대 100점)</span>
+                      <small>수업 시간당 3점씩 적립하여 성실하게 소통함</small>
+                    </div>
+                  </label>
+                  
+                  <label class="calc-check-label" id="lbl-check-p">
+                    <input type="checkbox" id="check-presentations" checked>
+                    <div class="check-desc">
+                      <span>중간/최종 자원 발표 수행 (최대 150점)</span>
+                      <small>슬라이드/웹 제작 등 적극적 주도 발표 참여</small>
+                    </div>
+                  </label>
+                  
+                  <label class="calc-check-label" id="lbl-check-peer">
+                    <input type="checkbox" id="check-peer" checked>
+                    <div class="check-desc">
+                      <span>프로젝트 및 동료 평가 기여 가산점 (50점)</span>
+                      <small>모둠 동료들로부터 기여도를 인정받음</small>
+                    </div>
+                  </label>
+                </div>
+              </div>
+              
+              <!-- Realtime Result Panel -->
+              <div class="calc-result-panel" id="calc-result">
+                <div class="result-main">
+                  <span class="result-lbl">최종 예측 점수</span>
+                  <div class="result-score-wrap">
+                    <span class="result-score-val" id="result-total-score">900</span>
+                    <span class="result-max">/ 1,000</span>
+                  </div>
+                </div>
+                <div class="result-grade-wrap">
+                  <span class="grade-val" id="result-grade">A+</span>
+                  <span class="grade-lbl">예상 학점</span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Syllabus Timeline Section -->
+    <section class="section-padding" id="syllabus">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge badge-cyan">Syllabus Roadmap</div>
+          <h2>16주 주별 상세 로드맵</h2>
+          <p>각 주차를 클릭하여 학습 목표, 기술적 도구, 그리고 과제 배점을 자세히 확인하세요.</p>
+        </div>
+        
+        <div class="roadmap-timeline">
+          <!-- Week 1 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W01</span>
+                  <h3 class="week-title">오리엔테이션 및 디지털 인프라 세팅</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 과목 소개, 학습 환경 구축 및 구글 클래스룸 계정 생성/연동법 교육</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Chrome 브라우저, Google Drive, 카카오 오픈채팅방(welcome)</span></li>
+                  <li class="detail-point"><i data-lucide="info"></i><span>**수업의 핵심 가치:** AI 리터러시 향상, 실용성 추구, 전공 필수 기본기 체득</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 2 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W02</span>
+                  <h3 class="week-title">NotebookLM 기반 스마트 학습 기초</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 협업을 위한 Google Docs 활용 및 구글 오피스 기본기 다지기</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Google Docs, NotebookLM AI 플랫폼</span></li>
+                  <li class="detail-point"><i data-lucide="info"></i><span>**핵심 실습:** 엔터테인먼트 산업 & K-컬처 분석용 NotebookLM 활용 워크플로우 학습</span></li>
+                  <li class="detail-point"><i data-lucide="heart"></i><span>**디인예 정신:** "주변의 실력자는 나를 성장시킬 완벽한 기회다." 공유와 협업 마인드셋 고취</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 3 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W03</span>
+                  <h3 class="week-title">Claude, Gemini & Canvas 활용 프레젠테이션 제작</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+                <span class="roadmap-badge rm-badge-assignment">실습 과제 (20점)</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 거대 언어 모델(LLM)을 활용한 기획서 작성 및 파워포인트 자동 시각화</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Claude, Gemini Deep Research, Google AI Studio Canvas</span></li>
+                  <li class="detail-point"><i data-lucide="edit"></i><span>**과제 안내:** 내가 좋아하는 엔터 세부 분야를 주제로 AI 융합 슬라이드 10장 제작 (3/18 자정 마감)</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 4 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W04</span>
+                  <h3 class="week-title">노코드 웹사이트 제작과 초고속 무료 배포</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-online">온라인 Meet 수업</span>
+                <span class="roadmap-badge rm-badge-assignment">실습 과제 (30점)</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** HTML 구조 기초 이해 및 모던 노코드 기술을 통한 실시간 웹 호스팅 구현</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Antigravity, GitHub Pages, Netlify Drop, Vercel</span></li>
+                  <li class="detail-point"><i data-lucide="edit"></i><span>**과제 안내:** 엔터테인먼트 세부 분야 소개 인터랙티브 HTML 웹페이지 구축 후 깃허브 배포 링크 제출</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 5 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W05</span>
+                  <h3 class="week-title">웹사이트 응용 및 Google Analytics 데이터 추적</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-online">온라인 Meet 수업</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** Notion 웹 게시, 구글 사이트 도구 활용법 및 실시간 방문자 행동 데이터 분석 세팅</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** 구글 사이트 도구, Notion, Google Analytics (GA4 측정 ID 연동)</span></li>
+                  <li class="detail-point"><i data-lucide="trending-up"></i><span>**핵심 역량:** 포트폴리오 웹사이트를 통한 성과 수집 및 취업 경쟁력(Competitive Edge) 확보</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 6 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W06</span>
+                  <h3 class="week-title">구글 AI Studio Build를 이용한 웹앱 디자인 & 개발</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-online">온라인 Meet 수업</span>
+                <span class="roadmap-badge rm-badge-assignment">실습 과제 (20점)</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 복잡한 개발 언어 대신 말(자연어)로 인터랙션 웹 앱을 뚝딱 생성하고 클라우드 배포</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Google AI Studio Build, Vercel, GitHub</span></li>
+                  <li class="detail-point"><i data-lucide="gift"></i><span>**한림대 혜택:** 구성원 대상 월 40,000 크레딧 AI 서비스 무료 이용 안내</span></li>
+                  <li class="detail-point"><i data-lucide="edit"></i><span>**과제 안내:** AI Studio Build로 만든 앱을 Vercel에 올려 정상 동작하는 라이브 URL 링크 제출</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 7 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W07</span>
+                  <h3 class="week-title">Google Stitch와 AI Studio Build의 연동 & 모둠 빌딩</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 기획한 앱의 데이터베이스(Firebase) 연결, UI 프로토타이핑 연동 및 핵심 학기 팀 빌딩</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Google Stitch, Firebase, AI Studio Build</span></li>
+                  <li class="detail-point"><i data-lucide="users"></i><span>**팀 프로젝트 빌딩:** 6개 대형 팀 빌딩(학부, 학년, 성별을 다양하게 융합한 최정예 조 편성)</span></li>
+                  <li class="detail-point"><i data-lucide="shield-alert"></i><span>**보안 주의사항:** Firebase API 키 깃허브 노출 예방 및 유출 시 레포지토리 삭제 대처 가이드</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 8 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W08</span>
+                  <h3 class="week-title">중간고사 기간 & 개인 앱 개발 과제 완료</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-assignment" style="background: rgba(220, 38, 38, 0.1); color: #f87171; border-color: rgba(220,38,38,0.2);">대형 중간 과제 (150점)</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**제출 마감:** 4월 28일 화요일 자정까지 (스마트리드 + 구클 동시 제출)</span></li>
+                  <li class="detail-point"><i data-lucide="file-text"></i><span>**제출 서류:** 구글 문서(Docs)로 작성한 2장 분량의 중간 보고서 (PDF/HWP 제출 불가)</span></li>
+                  <li class="detail-point"><i data-lucide="check-circle"></i><span>**보고서 양식:** 완성된 앱 Vercel 라이브 주소, 기획 의도, AI 채팅 스크린샷, 개발 과정 및 추후 고도화 가능성 포함</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 9 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W09</span>
+                  <h3 class="week-title">모둠 프로젝트 본격 구상 및 아이디어 디자인</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 과감하고 참신한 디지털 예술/인문 아이디어 도출 및 경쟁작 비교 분석 설계</span></li>
+                  <li class="detail-point"><i data-lucide="lightbulb"></i><span>**기획 핵심:** 해결하려는 고충(Pain-Point) 정의, 해결의 방향 및 지향 가치 설정, 팀별 업무 R&R 분담</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 10 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W10</span>
+                  <h3 class="week-title">프로젝트 아이디어 1차 발표 & 상호 동료 평가</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 모둠별 아이디어 스피치 및 구글 설문지를 통한 상호 피드백 수집 및 데이터 수집</span></li>
+                  <li class="detail-point"><i data-lucide="users"></i><span>**동료 평가 시스템:** 설문 평가의 성실도에 따른 개인 추가 배점 존재(모둠 간 차등 점수 필수)</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 11 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W11</span>
+                  <h3 class="week-title">구글 시트 & Google Apps Script 업무 자동화 실습</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 구글 시트 데이터를 분석해 반응형 대시보드를 생성하고, 메일 발송 스크립트를 짜서 업무 자동화 실습</span></li>
+                  <li class="detail-point"><i data-lucide="wrench"></i><span>**기술 도구:** Google Sheets, Google Apps Script, Gemini Canvas API</span></li>
+                  <li class="detail-point"><i data-lucide="bell"></i><span>**행사 공지:** 디인예 연례 프로젝트 전시회(CLC 오프라인 및 전용 웹 온라인) 참가 신청 접수 안내 (~5/15 마감)</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 12 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W12</span>
+                  <h3 class="week-title">모둠 프로젝트 중간 발표 및 구체적 빌드</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 모둠 프로젝트 중간 진척 공유 및 실제 배포 가능한 구체적 앱 렌더링 데모</span></li>
+                  <li class="detail-point"><i data-lucide="users"></i><span>**발표 순서:** 1. Synk → 2. 에브리타인 → 3. 스웩 → 4. 오디오북 → 5. 감자도리 → 6. DJ와 아이들</span></li>
+                  <li class="detail-point"><i data-lucide="star"></i><span>**평가 배점:** 중간 발표 성적 (평균 점수 * 20), 동료 평가 및 자조 평가 1회 기입 필수</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 13 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W13</span>
+                  <h3 class="week-title">프로젝트 고도화 및 깃허브 협업 branch 실습</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class" style="background: rgba(245, 158, 11, 0.1); color: #fbbf24; border-color: rgba(245,158,11,0.2);">5/25 월 공휴일 대체</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 협업 시 코드를 날려먹지 않고 안전하게 업데이트하기 위해 브랜치(Branch)를 활용한 Vercel Preview 테스트 실습</span></li>
+                  <li class="detail-point"><i data-lucide="git-pull-request"></i><span>**협업 흐름:** Branch 생성 → 파일 업로드 → Vercel 사전 확인 → Pull Request 생성 → 메인 브랜치 최종 Merge</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 14 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W14</span>
+                  <h3 class="week-title">프로젝트 최종 쇼케이스 및 디인예 전시회 개막</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+                <span class="roadmap-badge rm-badge-assignment" style="background: rgba(16, 185, 129, 0.1); color: #34d399; border-color: rgba(16,185,129,0.2);">최종 발표 (150점)</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**최종 쇼케이스:** 6월 1일 월요일, 발표 슬라이드가 아닌 직접 구축한 '프로젝트 웹사이트'를 띄워 실시간 시연 및 발표</span></li>
+                  <li class="detail-point"><i data-lucide="calendar"></i><span>**CLC 전시회 개최:** 6월 2일(화)부터 6월 4일(목)까지 오프라인 포스터(QR 링크 포함) 전시와 온라인 동시 진행</span></li>
+                  <li class="detail-point"><i data-lucide="check-square"></i><span>**최종 심사:** 월요일 밤 12시까지 상호 종합 평가 설문 미참여 시 개인 점수 감점</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 15 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W15</span>
+                  <h3 class="week-title">개인 포트폴리오 사이트 완성 및 데이터셋 수집</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-class">대면 강의</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**학습 목표:** 이번 학기 성과물들을 멋지게 담은 개인 웹 포트폴리오 제작 및 데이터 분석 입문</span></li>
+                  <li class="detail-point"><i data-lucide="database"></i><span>**데이터 분석 실습:** Kaggle(글로벌 영문), 공공데이터포털, Big Kinds(뉴스 분석 및 키워드 시각화) 데이터 활용법 실습</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Week 16 -->
+          <div class="roadmap-item reveal">
+            <div class="roadmap-dot"></div>
+            <div class="glass-panel roadmap-card">
+              <div class="roadmap-header">
+                <div class="roadmap-summary">
+                  <span class="week-num">W16</span>
+                  <h3 class="week-title">기말고사 및 학기 성적 마감</h3>
+                </div>
+                <i data-lucide="chevron-down" class="roadmap-toggle-icon"></i>
+              </div>
+              <div class="roadmap-badges">
+                <span class="roadmap-badge rm-badge-assignment">최종 성적 (20점)</span>
+              </div>
+              <div class="roadmap-content">
+                <ul class="week-detail-list">
+                  <li class="detail-point"><i data-lucide="target"></i><span>**최종 제출:** 스마트 리드에 본인의 최종 프로젝트 웹사이트 링크를 모든 학생이 반드시 기입 (~6/22까지)</span></li>
+                  <li class="detail-point"><i data-lucide="smile"></i><span>**학기를 마무리하며:** "성취보다 중요한 것은 성장입니다." 기술, 협업, 끝까지 포기하지 않는 태도로 성장한 한 학기 완결!</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Toolkit Section -->
+    <section class="section-padding" id="toolkit">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge badge-purple">Digital Toolkit</div>
+          <h2>수업의 주역: 디지털 툴킷</h2>
+          <p>수업시간에 다루며 여러분의 손발이 되어줄 고성능 툴들입니다. 카드를 클릭하면 상세 설명을 확인하실 수 있습니다.</p>
+        </div>
+        
+        <div class="toolkit-grid">
+          <!-- Tool 1: Claude -->
+          <div class="glass-panel tool-card glow-cyan reveal" id="tool-claude">
+            <div class="tool-icon-wrapper" style="color: var(--neon-cyan);">
+              <i data-lucide="bot"></i>
+            </div>
+            <h3>Claude 3.5 Sonnet</h3>
+            <p>보고서 기획, 슬라이드 뼈대 구성, 인터랙티브 HTML 웹페이지 코드를 정교하게 작성하는 대표 코딩 동반자.</p>
+            <span class="tool-use-week">3주차부터 집중 활용</span>
+          </div>
+
+          <!-- Tool 2: Gemini -->
+          <div class="glass-panel tool-card glow-purple reveal" id="tool-gemini">
+            <div class="tool-icon-wrapper" style="color: var(--neon-purple);">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <h3>Gemini 3.5 Flash</h3>
+            <p>Deep Research 기능을 이용한 문헌조사 및 슬라이드로 내보내기, 다양한 인포그래픽 리서치를 담당.</p>
+            <span class="tool-use-week">3~6주차 앱 연동 실습</span>
+          </div>
+
+          <!-- Tool 3: AI Studio Build -->
+          <div class="glass-panel tool-card glow-pink reveal" id="tool-aistudio">
+            <div class="tool-icon-wrapper" style="color: var(--neon-pink);">
+              <i data-lucide="layout-template"></i>
+            </div>
+            <h3>AI Studio Build</h3>
+            <p>별도의 개발 환경 세팅 없이 한글과 영어 자연어만으로 프론트엔드 앱 디자인부터 코드 생성까지 원스톱 해결.</p>
+            <span class="tool-use-week">6주차 중간 과제 핵심 툴</span>
+          </div>
+
+          <!-- Tool 4: Antigravity -->
+          <div class="glass-panel tool-card glow-blue reveal" id="tool-antigravity">
+            <div class="tool-icon-wrapper" style="color: var(--neon-blue);">
+              <i data-lucide="terminal"></i>
+            </div>
+            <h3>Antigravity SDK</h3>
+            <p>구글 딥마인드가 설계한 자율 에이전트 도구로, 지능형 봇과 로컬 파일을 수정하고 깃허브 배포를 직접 자동 조율.</p>
+            <span class="tool-use-week">4, 14주차 실무 응용</span>
+          </div>
+
+          <!-- Tool 5: GitHub Pages -->
+          <div class="glass-panel tool-card glow-cyan reveal" id="tool-github">
+            <div class="tool-icon-wrapper" style="color: var(--neon-cyan);">
+              <i data-lucide="github"></i>
+            </div>
+            <h3>GitHub Pages</h3>
+            <p>무료, 광고 없음, SSL 자동 적용 인프라. 소스코드를 올리면 1분 만에 전 세계에 라이브 웹사이트로 배포 완료.</p>
+            <span class="tool-use-week">4주차 배포 기초</span>
+          </div>
+
+          <!-- Tool 6: Vercel -->
+          <div class="glass-panel tool-card glow-purple reveal" id="tool-vercel">
+            <div class="tool-icon-wrapper" style="color: var(--neon-purple);">
+              <i data-lucide="cloud-lightning"></i>
+            </div>
+            <h3>Vercel</h3>
+            <p>GitHub 연동을 통해 푸시 한 번이면 빌드와 도메인 생성을 알아서 완료해주는 모던 개발자 최선호 배포 스택.</p>
+            <span class="tool-use-week">6주차 앱 출시용 인프라</span>
+          </div>
+
+          <!-- Tool 7: Google Analytics -->
+          <div class="glass-panel tool-card glow-pink reveal" id="tool-ga">
+            <div class="tool-icon-wrapper" style="color: var(--neon-pink);">
+              <i data-lucide="line-chart"></i>
+            </div>
+            <h3>Google Analytics (GA)</h3>
+            <p>내 사이트에 접속하는 실시간 방문자 수, 체류 시간, 유입 소스 등을 집계하여 마케팅 및 성과 증명에 활용.</p>
+            <span class="tool-use-week">5주차 데이터 수집 실습</span>
+          </div>
+
+          <!-- Tool 8: Google Stitch -->
+          <div class="glass-panel tool-card glow-blue reveal" id="tool-stitch">
+            <div class="tool-icon-wrapper" style="color: var(--neon-blue);">
+              <i data-lucide="layers"></i>
+            </div>
+            <h3>Google Stitch</h3>
+            <p>디자인된 다중 화면을 시각적으로 연결하고 프로토타이핑을 수행해 AI Studio로 다이렉트 내보내기 지원.</p>
+            <span class="tool-use-week">7주차 팀 빌딩 연동</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Section -->
+    <section class="section-padding" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="badge badge-pink">Team Projects</div>
+          <h2>모둠 프로젝트 & 전시회</h2>
+          <p>이번 학기에는 총 6개의 훌륭한 모둠 팀이 디지털 기술과 예술/인문 콘텐츠를 결합한 창작품을 선보입니다.</p>
+        </div>
+        
+        <div class="project-wrapper">
+          <!-- Left Column: Guide & Exhibition info -->
+          <div class="project-intro reveal">
+            <h3>모둠 프로젝트 최종 전시회</h3>
+            <p>
+              단순한 발표 슬라이드 중심의 발표회가 아닙니다. 학생들이 한 학기 동안 갈고닦은 생성형 AI, 구글 스티치, 파이어베이스 기술 등을 종합적으로 융합한 실제 '라이브 웹앱 서비스'를 전시합니다.
+            </p>
+            <p>
+              오프라인 포스터에 부착된 QR 코드를 통해 스마트폰으로 웹앱을 시연하며, 상호 동료 평가와 풍부한 피드백을 주고받아 진정한 디지털 리더로 도약합니다.
+            </p>
+            
+            <div class="glass-panel exhibition-card">
+              <div class="ex-title-wrap">
+                <i data-lucide="calendar" style="width: 1.25rem; height: 1.25rem; color: var(--neon-purple);"></i>
+                <span class="ex-title">전시회 공식 일정</span>
+              </div>
+              <ul class="ex-details">
+                <li class="ex-detail-item"><i data-lucide="check" style="width: 1rem; color: var(--neon-purple);"></i><strong>작품 제출</strong> <span>2026.05.25(월)까지 포스터 제출</span></li>
+                <li class="ex-detail-item"><i data-lucide="check" style="width: 1rem; color: var(--neon-purple);"></i><strong>전시 기간</strong> <span>2026.06.02(화) ~ 06.04(목)</span></li>
+                <li class="ex-detail-item"><i data-lucide="check" style="width: 1rem; color: var(--neon-purple);"></i><strong>전시 장소</strong> <span>한림대학교 CLC(학생지원센터) 로비 및 웹사이트</span></li>
+                <li class="ex-detail-item"><i data-lucide="check" style="width: 1rem; color: var(--neon-purple);"></i><strong>특이 사항</strong> <span>자율 부문 신설로 개인 출품작 전시 가능</span></li>
+              </ul>
+            </div>
+          </div>
+          
+          <!-- Right Column: 6 Teams list -->
+          <div class="team-grid reveal">
+            <!-- Team 1 -->
+            <div class="glass-panel team-card glow-cyan">
+              <div class="team-num">01</div>
+              <div class="team-info">
+                <h4>Synk</h4>
+                <p>박근영 팀장 주도 | 디지털 네트워킹과 인문의 싱크(Synk) 융합 서비스</p>
+              </div>
+            </div>
+
+            <!-- Team 2 -->
+            <div class="glass-panel team-card glow-purple">
+              <div class="team-num">02</div>
+              <div class="team-info">
+                <h4>에브리타인</h4>
+                <p>홍지윤 팀장 주도 | 403 Bypass를 해결하는 대학생 타임 스케줄러</p>
+              </div>
+            </div>
+
+            <!-- Team 3 -->
+            <div class="glass-panel team-card glow-pink">
+              <div class="team-num">03</div>
+              <div class="team-info">
+                <h4>스웩 (SWAG)</h4>
+                <p>이동재 팀장 주도 | 디지털 힙합 감성과 예술 콘텐츠 융합 플랫폼</p>
+              </div>
+            </div>
+
+            <!-- Team 4 -->
+            <div class="glass-panel team-card glow-blue">
+              <div class="team-num">04</div>
+              <div class="team-info">
+                <h4>오디오북</h4>
+                <p>황도영 팀장 주도 | AI TTS를 활용한 인문 텍스트 감성 오디오북 앱</p>
+              </div>
+            </div>
+
+            <!-- Team 5 -->
+            <div class="glass-panel team-card glow-cyan">
+              <div class="team-num">05</div>
+              <div class="team-info">
+                <h4>감자도리</h4>
+                <p>손한빈 팀장 주도 | 강원도 한림대 감자 테마 인터랙티브 로컬 웹앱</p>
+              </div>
+            </div>
+
+            <!-- Team 6 -->
+            <div class="glass-panel team-card glow-purple">
+              <div class="team-num">06</div>
+              <div class="team-info">
+                <h4>DJ와 아이들</h4>
+                <p>학생 연합 빌딩 | 실시간 플레이리스트 및 인터랙티브 뮤직 아트 스테이지</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#" class="footer-logo">
+          <div class="logo-icon">
+            <i data-lucide="sparkles" style="width: 1.25rem; height: 1.25rem; color: #fff;"></i>
+          </div>
+          <span>디지털인문예술전공</span>
+        </a>
+        <p class="footer-quote">
+          "성취보다 더 중요한 것은 <span>성장</span>이며, 실수조차 결국 <span>학습과 성공의 과정</span>입니다."<br>
+          공유와 협업의 문화 속에서 함께하는 디지털 인문예술의 여정.
+        </p>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 한림대학교 디지털인문예술전공. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="https://smartlead.hallym.ac.kr" class="footer-link" target="_blank" rel="noopener">Smart Lead</a></li>
+          <li><a href="#" class="footer-link" id="link-classroom-code">구클룸 코드: m6mguzuf</a></li>
+          <li><a href="mailto:vadoropupille@gmail.com" class="footer-link">교수님 메일</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
